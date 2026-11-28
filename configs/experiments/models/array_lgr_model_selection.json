@@ -1,0 +1,24 @@
+{
+  "k_neighbors": 32,
+  "metrics": [
+    "ftle",
+    "cauchy_green"
+  ],
+  "name": "array_lgr_model_selection",
+  "regression": {
+    "candidate_models": [
+      "first_order",
+      "polynomial_order_2",
+      "polynomial_order_4",
+      "anchored_gp"
+    ],
+    "condition_threshold": 1000000000000.0,
+    "kernel_length_scale": 1.0,
+    "length_scale": "rms",
+    "min_improvement": 0.05,
+    "name": "model_selection",
+    "random_state": 0,
+    "regularization": 0.0,
+    "validation_fraction": 0.25
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "polynomial_validation",
+  "outputs": [
+    "trajectory_layout",
+    "ftle",
+    "one_snapshot_residual",
+    "normalized_residual",
+    "condition_number",
+    "length_scale",
+    "prediction_uncertainty",
+    "F_uncertainty",
+    "hessian_uncertainty",
+    "residual_histogram"
+  ]
+}

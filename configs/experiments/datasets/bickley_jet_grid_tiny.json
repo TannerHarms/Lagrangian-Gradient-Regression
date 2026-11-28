@@ -1,0 +1,24 @@
+{
+  "dataset_id": "analytic2d_bickley_jet_grid_tiny_seed0",
+  "dropout": {
+    "probability": 0.0
+  },
+  "integrator": {
+    "atol": 1e-09,
+    "n_jobs": 1,
+    "rtol": 1e-07
+  },
+  "flow": "bickley_jet",
+  "mode": "gridded",
+  "noise": {
+    "position_std": 0.0
+  },
+  "n_particles": 9,
+  "seed": 0,
+  "tier": "tiny",
+  "time_count": 31,
+  "time_span": [
+    0.0,
+    15.0
+  ]
+}

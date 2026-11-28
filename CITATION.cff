@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Lagrangian Gradient Regression (LGR)"
+type: software
+authors:
+  - family-names: Harms
+    given-names: Tanner D.
+repository-code: "https://github.com/TannerHarms/Lagrangian-Gradient-Regression"
+license: MIT
+version: 0.1.0
+preferred-citation:
+  type: article
+  title: "Lagrangian gradient regression for the detection of coherent structures from sparse trajectory data"
+  authors:
+    - family-names: Harms
+      given-names: Tanner D.
+    - family-names: Brunton
+      given-names: Steven L.
+    - family-names: McKeon
+      given-names: Beverley J.
+  journal: "Royal Society Open Science"
+  volume: 11
+  issue: 10
+  start: 240586
+  year: 2024
+  doi: "10.1098/rsos.240586"

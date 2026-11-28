@@ -1,0 +1,23 @@
+{
+  "backend": "jax",
+  "backend_options": {
+    "query_block_size": 4096
+  },
+  "finite_time": {
+    "duration": 15.0,
+    "start_time": 0.0
+  },
+  "k_neighbors": 8,
+  "metrics": [
+    "ftle",
+    "lavd",
+    "vort"
+  ],
+  "name": "array_lgr_gpu",
+  "regression": {
+    "name": "pseudoinverse",
+    "regularization": 1e-10
+  },
+  "step_time": 0.25,
+  "vorticity_source": "analytic_if_available"
+}

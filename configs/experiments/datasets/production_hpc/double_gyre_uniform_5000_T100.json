@@ -1,0 +1,27 @@
+{
+  "category": "production_hpc",
+  "dataset_id": "production2d_double_gyre_uniform_5000_T100_seed0",
+  "dropout": {
+    "probability": 0.0
+  },
+  "flow": "double_gyre",
+  "integrator": {
+    "backend": "jax",
+    "batch_size": 65536,
+    "dtype": "float32",
+    "substeps_per_interval": 4,
+    "wrap_periodic": false
+  },
+  "mode": "uniform_random",
+  "n_particles": 5000,
+  "noise": {
+    "position_std": 0.0
+  },
+  "seed": 0,
+  "tier": "production",
+  "time_step": 0.025,
+  "time_span": [
+    0.0,
+    100.0
+  ]
+}

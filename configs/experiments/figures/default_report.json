@@ -1,0 +1,11 @@
+{
+  "name": "default_report",
+  "outputs": [
+    "trajectory_layout",
+    "ftle",
+    "lavd",
+    "vorticity",
+    "one_snapshot_residual",
+    "integrated_residual"
+  ]
+}

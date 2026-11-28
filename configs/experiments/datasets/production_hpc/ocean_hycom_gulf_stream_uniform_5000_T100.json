@@ -1,0 +1,44 @@
+{
+  "category": "production_hpc",
+  "dataset_id": "production2d_ocean_hycom_gulf_stream_uniform_5000_T100_seed0",
+  "dropout": {
+    "probability": 0.0
+  },
+  "flow": "ocean_gridded",
+  "integrator": {
+    "atol": 1e-8,
+    "backend": "scipy",
+    "dtype": "float32",
+    "max_step": 0.125,
+    "n_jobs": 8,
+    "rtol": 1e-6,
+    "wrap_periodic": false
+  },
+  "mode": "uniform_random",
+  "n_particles": 5000,
+  "noise": {
+    "position_std": 0.0
+  },
+  "seed": 0,
+  "source": {
+    "kind": "hycom",
+    "lat_range": [
+      25.0,
+      40.0
+    ],
+    "lon_range": [
+      -80.0,
+      -65.0
+    ],
+    "time_range": [
+      "2020-01-01",
+      "2020-04-10"
+    ]
+  },
+  "tier": "production",
+  "time_step": 0.25,
+  "time_span": [
+    0.0,
+    100.0
+  ]
+}

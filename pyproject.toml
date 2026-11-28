@@ -1,0 +1,99 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+# The distribution is named in full because `lgr` on PyPI is an unrelated project.
+# The import name is `lgr`.
+name = "lagrangian-gradient-regression"
+version = "0.1.0"
+description = "Lagrangian Gradient Regression for the detection of Lagrangian Coherent Structures from sparse trajectory data."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Tanner Harms" },
+]
+keywords = [
+    "lagrangian",
+    "coherent structures",
+    "FTLE",
+    "gradient regression",
+    "fluid dynamics",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+dependencies = [
+    "numpy>=1.23",
+    "pandas>=1.5",
+    "scipy>=1.9",
+    "scikit-learn>=1.1",
+    "matplotlib>=3.6",
+    "sympy>=1.11",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7",
+    "pytest-cov",
+    "ruff",
+]
+ocean = [
+    "requests>=2.28",
+    "xarray>=2022.9",
+    "netcdf4>=1.6",
+]
+jax = [
+    "jax>=0.4",
+]
+cuda = [
+    "jax[cuda12]>=0.4; platform_system == 'Linux'",
+]
+gpu = [
+    "jax[cuda12]>=0.4; platform_system == 'Linux'",
+]
+rocm = [
+    "jax[rocm]>=0.4; platform_system == 'Linux'",
+]
+
+[project.urls]
+Repository = "https://github.com/TannerHarms/Lagrangian-Gradient-Regression"
+Paper = "https://doi.org/10.1098/rsos.240586"
+Issues = "https://github.com/TannerHarms/Lagrangian-Gradient-Regression/issues"
+
+# ---------------------------------------------------------------------------
+# Hatch — src layout
+# ---------------------------------------------------------------------------
+[tool.hatch.build.targets.wheel]
+packages = ["src/lgr"]
+
+# The source distribution carries the library and its tests, not the notebooks.
+[tool.hatch.build.targets.sdist]
+include = ["src/lgr", "tests", "README.md", "LICENSE", "CITATION.cff", "pyproject.toml"]
+
+# ---------------------------------------------------------------------------
+# Pytest
+# ---------------------------------------------------------------------------
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+# ---------------------------------------------------------------------------
+# Ruff (linting / formatting)
+# ---------------------------------------------------------------------------
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+ignore = ["E501"]

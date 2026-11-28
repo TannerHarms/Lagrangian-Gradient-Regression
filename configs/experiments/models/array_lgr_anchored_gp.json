@@ -1,0 +1,17 @@
+{
+  "k_neighbors": 30,
+  "metrics": [
+    "ftle",
+    "cauchy_green"
+  ],
+  "name": "array_lgr_anchored_gp",
+  "regression": {
+    "compute_hessian": true,
+    "kernel": "rbf",
+    "kernel_length_scale": 2.0,
+    "length_scale_mode": "rms",
+    "name": "anchored_gp",
+    "regularization": 1e-8,
+    "signal_variance": 1.0
+  }
+}

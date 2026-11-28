@@ -1,0 +1,17 @@
+{
+  "k_neighbors": 8,
+  "finite_time": {
+    "duration": 15.0,
+    "start_time": 0.0
+  },
+  "metrics": [
+    "ftle",
+    "lavd",
+    "vort"
+  ],
+  "name": "array_lgr_default",
+  "regression": {
+    "name": "pseudoinverse",
+    "regularization": null
+  }
+}

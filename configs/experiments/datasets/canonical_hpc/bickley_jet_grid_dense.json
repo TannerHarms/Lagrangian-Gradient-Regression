@@ -1,0 +1,27 @@
+{
+  "category": "canonical_dense",
+  "dataset_id": "canonical2d_bickley_jet_grid_dense_seed0",
+  "dropout": {
+    "probability": 0.0
+  },
+  "flow": "bickley_jet",
+  "integrator": {
+    "backend": "jax",
+    "batch_size": 65536,
+    "dtype": "float32",
+    "substeps_per_interval": 4,
+    "wrap_periodic": true
+  },
+  "mode": "gridded",
+  "n_particles": 1024,
+  "noise": {
+    "position_std": 0.0
+  },
+  "seed": 0,
+  "tier": "dense",
+  "time_step": 0.025,
+  "time_span": [
+    0.0,
+    15.0
+  ]
+}

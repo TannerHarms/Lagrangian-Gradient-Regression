@@ -1,0 +1,19 @@
+{
+  "dataset_id": "analytic3d_linear3d_random_tiny_seed0",
+  "dropout": {
+    "probability": 0.0
+  },
+  "flow": "linear3d",
+  "mode": "uniform_random",
+  "noise": {
+    "position_std": 0.0
+  },
+  "n_particles": 36,
+  "seed": 0,
+  "tier": "tiny",
+  "time_count": 5,
+  "time_span": [
+    0.0,
+    1.0
+  ]
+}

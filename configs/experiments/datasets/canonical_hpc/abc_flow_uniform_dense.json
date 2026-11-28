@@ -1,0 +1,27 @@
+{
+  "category": "canonical_dense",
+  "dataset_id": "canonical3d_abc_flow_uniform_dense_seed0",
+  "dropout": {
+    "probability": 0.0
+  },
+  "flow": "abc_flow",
+  "integrator": {
+    "backend": "jax",
+    "batch_size": 65536,
+    "dtype": "float32",
+    "substeps_per_interval": 4,
+    "wrap_periodic": true
+  },
+  "mode": "uniform_random",
+  "n_particles": 1048576,
+  "noise": {
+    "position_std": 0.0
+  },
+  "seed": 0,
+  "tier": "dense",
+  "time_step": 0.025,
+  "time_span": [
+    0.0,
+    5.0
+  ]
+}

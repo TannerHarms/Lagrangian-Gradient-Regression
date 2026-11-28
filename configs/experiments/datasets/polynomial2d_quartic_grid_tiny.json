@@ -1,0 +1,49 @@
+{
+  "dataset_id": "synthetic2d_polynomial_map_order4_grid_tiny_seed0",
+  "dim": 2,
+  "domain": [
+    [
+      -0.75,
+      0.75
+    ],
+    [
+      -0.75,
+      0.75
+    ]
+  ],
+  "dropout": {
+    "probability": 0.0
+  },
+  "flow": "polynomial_map",
+  "map": {
+    "generate_default_terms": true,
+    "higher_order_scale": 0.035,
+    "linear": [
+      [
+        1.02,
+        0.12
+      ],
+      [
+        -0.08,
+        0.98
+      ]
+    ],
+    "translation": [
+      0.0,
+      0.0
+    ]
+  },
+  "mode": "grid",
+  "noise": {
+    "position_std": 0.0
+  },
+  "n_particles": 15,
+  "polynomial_order": 4,
+  "seed": 0,
+  "tier": "tiny",
+  "time_count": 2,
+  "time_span": [
+    0.0,
+    1.0
+  ]
+}

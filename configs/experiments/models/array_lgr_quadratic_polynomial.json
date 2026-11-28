@@ -1,0 +1,20 @@
+{
+  "k_neighbors": 12,
+  "finite_time": {
+    "duration": 15.0,
+    "start_time": 0.0
+  },
+  "metrics": [
+    "ftle",
+    "lavd",
+    "vort"
+  ],
+  "name": "array_lgr_quadratic_polynomial",
+  "regression": {
+    "include_intercept": false,
+    "length_scale": "rms",
+    "name": "polynomial_library",
+    "order": 2,
+    "regularization": 0.0
+  }
+}
