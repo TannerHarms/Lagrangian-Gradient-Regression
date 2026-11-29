@@ -18,7 +18,7 @@ pip install lagrangian-gradient-regression
 ```
 
 The package is imported as `lgr`. It is distributed under its full name because the name `lgr`
-on PyPI belongs to an unrelated project; do not `pip install lgr`. Python 3.10 or newer.
+on PyPI belongs to an unrelated project; do not `pip install lgr`. Python 3.12 or newer.
 
 Optional extras: `[ocean]` for the gridded ocean-data readers and `[jax]` for the JAX backend.
 
